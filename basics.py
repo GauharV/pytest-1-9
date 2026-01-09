@@ -4,5 +4,5 @@ def calculate_discount(price, is_member):
     Members receive a 10% discount.
     """
     if is_member:
-        return price - 0.10
+        return price - (price / 10)
     return price

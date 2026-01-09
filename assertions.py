@@ -1,4 +1,4 @@
 def withdraw(balance, amount):
     if amount > balance:
-        return balance
+        raise ValueError("Insufficient funds")
     return balance - amount
